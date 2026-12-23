@@ -19,12 +19,36 @@
 
 const char PASSWORD[] = "LIFI";
 
-const int CR[] = {255,   0,   0, 255,   0, 255, 255, 148};
-const int CG[] = {  0, 255,   0, 255, 255,   0, 255,   0};
-const int CB[] = {  0,   0, 255,   0, 255, 255, 255, 211};
+const int CR[] = {
+  255,   0,   0, 255,   0, 255, 255, 148,
+  128, 128,   0, 128,   0,   0, 255, 255,
+  255, 255, 255, 255, 255, 255,  75, 139,
+  255, 255,   0, 255,  64, 128
+};
+
+const int CG[] = {
+    0, 255,   0, 255, 255,   0, 255,   0,
+    0,   0, 128,   0, 128,   0, 165, 127,
+  192, 105, 182, 218,  20, 140,   0,   0,
+   20, 160, 255,  69, 224,   0
+};
+
+const int CB[] = {
+    0,   0, 255,   0, 255, 255, 255, 211,
+    0, 128,   0, 128, 128, 128,   0, 212,
+  203, 180, 193, 185, 147,   0, 130, 139,
+  147, 122,   0,   0, 208, 128
+};
+
 const char* CNAME[] = {
-  "RED","GREEN","BLUE","YELLOW",
-  "CYAN","MAGENTA","WHITE","VIOLET"
+  "RED", "GREEN", "BLUE", "YELLOW",
+  "CYAN", "MAGENTA", "WHITE", "VIOLET",
+  "MAROON", "OLIVE", "DARK GREEN", "PURPLE",
+  "TEAL", "NAVY", "ORANGE", "SPRING GREEN",
+  "PINK", "INDIAN RED", "PLUM", "GOLD",
+  "CRIMSON", "DARK ORANGE", "INDIGO", "SLATE BLUE",
+  "DEEP PINK", "MEDIUM AQUAMARINE", "YELLOW GREEN",
+  "TOMATO", "TURQUOISE", "GRAY"
 };
 
 int charIdx(char c) { return (int)c % 8; }
